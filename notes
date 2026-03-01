@@ -1,0 +1,29 @@
+
+
+GAME
+    PLAYER = PLAYER
+    PLAYER = PLAYER
+    player_1_starts = bool
+    BOARD = BOARD
+    is_running = bool
+
+
+PLAYER
+    NAME = str
+    TYPE = TYPE
+    XO_CHARACTER = str
+
+TYPE(ENUM)
+    PERSON
+    RANDOM
+    SMART_RANDOM
+
+
+SUPERBOARD(BOARD)
+    is game game over function
+    board navigation
+
+BOARD
+    values of 9 cells
+    final value = NONE
+    tic tac toe functions
